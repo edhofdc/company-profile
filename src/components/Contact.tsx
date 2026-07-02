@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import RevealOnScroll from "@/components/RevealOnScroll";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -58,6 +59,7 @@ export default function Contact() {
     <section id="contact" className="relative py-24 md:py-32 px-6 bg-dark-surface/50">
       <div className="max-w-6xl mx-auto">
         {/* Section heading */}
+        <RevealOnScroll>
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold text-light-text mb-4">
             Get in <span className="text-neon-pink">Touch</span>
@@ -205,6 +207,7 @@ export default function Contact() {
             </div>
           </div>
         </div>
+        </RevealOnScroll>
       </div>
     </section>
   );

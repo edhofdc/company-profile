@@ -1,3 +1,5 @@
+import RevealOnScroll from "@/components/RevealOnScroll";
+
 export default function About() {
   const stats = [
     { value: "50+", label: "Projects Delivered" },
@@ -11,6 +13,7 @@ export default function About() {
       id="about"
       className="relative py-24 md:py-32 px-6"
     >
+      <RevealOnScroll>
       <div className="max-w-6xl mx-auto">
         {/* Section heading */}
         <div className="text-center mb-16">
@@ -92,6 +95,7 @@ export default function About() {
           </div>
         </div>
       </div>
+      </RevealOnScroll>
     </section>
   );
 }

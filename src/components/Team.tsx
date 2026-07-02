@@ -1,3 +1,5 @@
+import RevealOnScroll from "@/components/RevealOnScroll";
+
 const team = [
   {
     name: "Alex Rivera",
@@ -30,6 +32,7 @@ export default function Team() {
     <section id="team" className="relative py-24 md:py-32 px-6">
       <div className="max-w-6xl mx-auto">
         {/* Section heading */}
+        <RevealOnScroll>
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold text-light-text mb-4">
             Meet the <span className="text-neon-cyan">Team</span>
@@ -85,6 +88,7 @@ export default function Team() {
             </div>
           ))}
         </div>
+      </RevealOnScroll>
       </div>
     </section>
   );

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import RevealOnScroll from "@/components/RevealOnScroll";
 
 const services = [
   {
@@ -70,6 +71,7 @@ export default function Services() {
     <section id="services" className="relative py-24 md:py-32 px-6 bg-dark-surface/50">
       <div className="max-w-6xl mx-auto">
         {/* Section heading */}
+        <RevealOnScroll>
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold text-light-text mb-4">
             Our <span className="text-neon-pink">Services</span>
@@ -118,6 +120,7 @@ export default function Services() {
             </div>
           ))}
         </div>
+      </RevealOnScroll>
       </div>
     </section>
   );
