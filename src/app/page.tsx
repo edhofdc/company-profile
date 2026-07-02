@@ -1,10 +1,17 @@
+import Hero from "@/components/Hero";
+import About from "@/components/About";
+import Services from "@/components/Services";
+import Team from "@/components/Team";
+import Contact from "@/components/Contact";
+
 export default function Home() {
   return (
     <>
-      {/* Sections will be added here */}
-      <div className="min-h-screen flex items-center justify-center">
-        <p className="text-neon-cyan text-lg">NovaTech — Coming Soon</p>
-      </div>
+      <Hero />
+      <About />
+      <Services />
+      <Team />
+      <Contact />
     </>
   );
 }
