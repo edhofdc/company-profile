@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: "NovaTech — Innovating the Future",
   description:
     "NovaTech is a cutting-edge technology startup specializing in web, mobile, AI, and cloud solutions.",
+  icons: {
+    icon: "/favicon.svg",
+  },
   openGraph: {
     title: "NovaTech — Innovating the Future",
     description:
